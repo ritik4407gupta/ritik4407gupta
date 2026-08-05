@@ -1,18 +1,427 @@
-# 💫 About Me:
-Web Dev | HTML, CSS, JS, Tailwind | Exploring React & Node.js | Obsessed with clean UI, animations & responsive design | 
+<div align="center">
 
+# 👋 Hi, I'm Ritik Gupta
 
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/Ritik_07) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/ritikg4407) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:ritikg838980@gmail.com) 
+### 🚀 AI Engineer in Progress • Machine Learning Enthusiast • Full Stack Developer • Generative AI Explorer
 
-# 💻 Tech Stack:
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Nix](https://img.shields.io/badge/NIX-5277C3.svg?style=for-the-badge&logo=NixOS&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![Flask](https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white) ![Flutter](https://img.shields.io/badge/Flutter-%2302569B.svg?style=for-the-badge&logo=Flutter&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![OpenCV](https://img.shields.io/badge/opencv-%23white.svg?style=for-the-badge&logo=opencv&logoColor=white) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=ritik4407gupta&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=ritik4407gupta&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=ritik4407gupta&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+<img src="https://readme-typing-svg.herokuapp.com?font=Poppins&weight=600&size=28&pause=1000&color=00F7FF&center=true&vCenter=true&random=false&width=900&lines=Building+AI+Applications;Machine+Learning+%7C+Deep+Learning;Generative+AI+Developer;Computer+Vision+Enthusiast;Full+Stack+Developer;Always+Learning+Something+New+🚀"/>
+
+<br>
+
+<img src="https://komarev.com/ghpvc/?username=ritik4407gupta&label=Profile%20Views&color=0e75b6&style=for-the-badge"/>
+
+</div>
 
 ---
-[![](https://visitcount.itsvg.in/api?id=ritik4407gupta&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+# 💫 About Me
+
+🎓 Computer Science Student passionate about solving real-world problems with **Artificial Intelligence**.
+
+🤖 I enjoy building modern applications powered by **Machine Learning**, **Deep Learning**, and **Generative AI** while creating beautiful and responsive user interfaces.
+
+### 🔥 Currently Working On
+
+- 🤖 Machine Learning Projects
+- 🧠 Deep Learning
+- 💬 LLM Applications
+- 🔍 Retrieval-Augmented Generation (RAG)
+- 🎯 Computer Vision
+- ⚙️ MLOps
+- 🌐 Full Stack Development
+
+### 🎯 Career Goal
+
+To become an **AI Engineer** building intelligent products that impact millions of users.
+
+---
+
+# 🚀 Featured Projects
+
+| Project | Description | Tech |
+|----------|-------------|------|
+| 🤖 **AI SH** | Intelligent AI-powered workflow platform | Python • Flask • AI |
+| 💬 **ChatBits** | Real-time communication platform inspired by Discord | Next.js • Supabase |
+| 📺 **KeyMoments** | AI YouTube Video Summarizer with timestamps | Next.js • OpenAI |
+| 🧠 **FlashMind** | AI-powered flashcard learning platform | React • Flask |
+| 📊 **ERP AI** | Smart India Hackathon AI ERP Solution | AI • ML |
+| 🌐 **Portfolio Website** | Modern responsive portfolio | Next.js • Tailwind |
+
+> ⭐ Check out my repositories for more AI, ML, and Full Stack projects!
+
+---
+
+# 💻 Tech Stack
+
+### 👨‍💻 Languages
+
+<p>
+
+<img src="https://skillicons.dev/icons?i=python,cpp,c,java,js,ts"/>
+
+</p>
+
+### 🎨 Frontend
+
+<p>
+
+<img src="https://skillicons.dev/icons?i=html,css,tailwind,react,nextjs,vite"/>
+
+</p>
+
+### ⚙️ Backend
+
+<p>
+
+<img src="https://skillicons.dev/icons?i=nodejs,express,flask"/>
+
+</p>
+
+### 🤖 AI / Machine Learning
+
+<p>
+
+<img src="https://skillicons.dev/icons?i=python"/>
+
+</p>
+
+- NumPy
+- Pandas
+- Matplotlib
+- OpenCV
+- Scikit-Learn
+- TensorFlow *(Learning)*
+- PyTorch *(Learning)*
+- Hugging Face *(Learning)*
+- LangChain *(Learning)*
+
+### 🛠 Tools
+
+<p>
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode,linux,postman"/>
+
+</p>
+
+---
+
+# 📈 GitHub Analytics
+
+<div align="center">
+
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=ritik4407gupta&show_icons=true&theme=tokyonight&hide_border=true"/>
+
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ritik4407gupta&layout=compact&theme=tokyonight&hide_border=true"/>
+
+</div>
+
+<br>
+
+<div align="center">
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=ritik4407gupta&theme=tokyonight&hide_border=true"/>
+
+</div>
+
+---
+
+# 📊 Contribution Graph
+
+<div align="center">
+
+[![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=ritik4407gupta&theme=tokyo-night)]()
+
+</div>
+
+---
+
+# 🏆 GitHub Trophies
+
+<div align="center">
+
+![](https://github-profile-trophy.vercel.app/?username=ritik4407gupta&theme=tokyonight&no-frame=true&margin-w=15)
+
+</div>
+
+---
+
+# 🌱 Currently Learning
+
+```text
+Machine Learning      ████████████████░ 90%
+
+Deep Learning         █████████████░░░ 80%
+
+Generative AI         ██████████████░░ 85%
+
+Computer Vision       ███████████░░░░░ 70%
+
+MLOps                 ████████░░░░░░░░ 55%
+
+Next.js               █████████████░░░ 80%
+```
+
+---
+
+# 🎯 2026 Goals
+
+- 🚀 Build production-ready AI applications
+- 🧠 Master Deep Learning
+- 🤖 Build LLM-based projects
+- 🌍 Contribute to Open Source
+- 📚 Learn MLOps
+- 🏆 Crack AI/ML internships
+- 💼 Become an AI Engineer
+
+---
+
+# 📫 Connect With Me
+
+<p align="center">
+
+<a href="mailto:ritikg838980@gmail.com">
+<img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+
+<a href="https://linkedin.com/in/ritikg4407">
+<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+
+<a href="https://instagram.com/Ritik_07">
+<img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/>
+</a>
+
+</p>
+
+---
+
+# 💡 Quote
+
+<div align="center">
+
+### *"Turning ideas into intelligent products through code, creativity, and AI."*
+
+</div>
+
+---
+
+<div align="center">
+
+### ⭐ Thanks for visiting my profile!
+
+*"If you like my work, consider giving a ⭐ to my repositories."*
+
+</div><div align="center">
+
+# 👋 Hi, I'm Ritik Gupta
+
+### 🚀 AI Engineer in Progress • Machine Learning Enthusiast • Full Stack Developer • Generative AI Explorer
+
+<img src="https://readme-typing-svg.herokuapp.com?font=Poppins&weight=600&size=28&pause=1000&color=00F7FF&center=true&vCenter=true&random=false&width=900&lines=Building+AI+Applications;Machine+Learning+%7C+Deep+Learning;Generative+AI+Developer;Computer+Vision+Enthusiast;Full+Stack+Developer;Always+Learning+Something+New+🚀"/>
+
+<br>
+
+<img src="https://komarev.com/ghpvc/?username=ritik4407gupta&label=Profile%20Views&color=0e75b6&style=for-the-badge"/>
+
+</div>
+
+---
+
+# 💫 About Me
+
+🎓 Computer Science Student passionate about solving real-world problems with **Artificial Intelligence**.
+
+🤖 I enjoy building modern applications powered by **Machine Learning**, **Deep Learning**, and **Generative AI** while creating beautiful and responsive user interfaces.
+
+### 🔥 Currently Working On
+
+- 🤖 Machine Learning Projects
+- 🧠 Deep Learning
+- 💬 LLM Applications
+- 🔍 Retrieval-Augmented Generation (RAG)
+- 🎯 Computer Vision
+- ⚙️ MLOps
+- 🌐 Full Stack Development
+
+### 🎯 Career Goal
+
+To become an **AI Engineer** building intelligent products that impact millions of users.
+
+---
+
+# 🚀 Featured Projects
+
+| Project | Description | Tech |
+|----------|-------------|------|
+| 🤖 **AI SH** | Intelligent AI-powered workflow platform | Python • Flask • AI |
+| 💬 **ChatBits** | Real-time communication platform inspired by Discord | Next.js • Supabase |
+| 📺 **KeyMoments** | AI YouTube Video Summarizer with timestamps | Next.js • OpenAI |
+| 🧠 **FlashMind** | AI-powered flashcard learning platform | React • Flask |
+| 📊 **ERP AI** | Smart India Hackathon AI ERP Solution | AI • ML |
+| 🌐 **Portfolio Website** | Modern responsive portfolio | Next.js • Tailwind |
+
+> ⭐ Check out my repositories for more AI, ML, and Full Stack projects!
+
+---
+
+# 💻 Tech Stack
+
+### 👨‍💻 Languages
+
+<p>
+
+<img src="https://skillicons.dev/icons?i=python,cpp,c,java,js,ts"/>
+
+</p>
+
+### 🎨 Frontend
+
+<p>
+
+<img src="https://skillicons.dev/icons?i=html,css,tailwind,react,nextjs,vite"/>
+
+</p>
+
+### ⚙️ Backend
+
+<p>
+
+<img src="https://skillicons.dev/icons?i=nodejs,express,flask"/>
+
+</p>
+
+### 🤖 AI / Machine Learning
+
+<p>
+
+<img src="https://skillicons.dev/icons?i=python"/>
+
+</p>
+
+- NumPy
+- Pandas
+- Matplotlib
+- OpenCV
+- Scikit-Learn
+- TensorFlow *(Learning)*
+- PyTorch *(Learning)*
+- Hugging Face *(Learning)*
+- LangChain *(Learning)*
+
+### 🛠 Tools
+
+<p>
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode,linux,postman"/>
+
+</p>
+
+---
+
+# 📈 GitHub Analytics
+
+<div align="center">
+
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=ritik4407gupta&show_icons=true&theme=tokyonight&hide_border=true"/>
+
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ritik4407gupta&layout=compact&theme=tokyonight&hide_border=true"/>
+
+</div>
+
+<br>
+
+<div align="center">
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=ritik4407gupta&theme=tokyonight&hide_border=true"/>
+
+</div>
+
+---
+
+# 📊 Contribution Graph
+
+<div align="center">
+
+[![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=ritik4407gupta&theme=tokyo-night)]()
+
+</div>
+
+---
+
+# 🏆 GitHub Trophies
+
+<div align="center">
+
+![](https://github-profile-trophy.vercel.app/?username=ritik4407gupta&theme=tokyonight&no-frame=true&margin-w=15)
+
+</div>
+
+---
+
+# 🌱 Currently Learning
+
+```text
+Machine Learning      ████████████████░ 90%
+
+Deep Learning         █████████████░░░ 80%
+
+Generative AI         ██████████████░░ 85%
+
+Computer Vision       ███████████░░░░░ 70%
+
+MLOps                 ████████░░░░░░░░ 55%
+
+Next.js               █████████████░░░ 80%
+```
+
+---
+
+# 🎯 2026 Goals
+
+- 🚀 Build production-ready AI applications
+- 🧠 Master Deep Learning
+- 🤖 Build LLM-based projects
+- 🌍 Contribute to Open Source
+- 📚 Learn MLOps
+- 🏆 Crack AI/ML internships
+- 💼 Become an AI Engineer
+
+---
+
+# 📫 Connect With Me
+
+<p align="center">
+
+<a href="mailto:ritikg838980@gmail.com">
+<img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+
+<a href="https://linkedin.com/in/ritikg4407">
+<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+
+<a href="https://instagram.com/Ritik_07">
+<img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/>
+</a>
+
+</p>
+
+---
+
+# 💡 Quote
+
+<div align="center">
+
+### *"Turning ideas into intelligent products through code, creativity, and AI."*
+
+</div>
+
+---
+
+<div align="center">
+
+### ⭐ Thanks for visiting my profile!
+
+*"If you like my work, consider giving a ⭐ to my repositories."*
+
+</div>
