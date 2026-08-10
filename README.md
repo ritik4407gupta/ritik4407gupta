@@ -7,9 +7,6 @@
 <img src="https://readme-typing-svg.herokuapp.com?font=Poppins&weight=600&size=28&pause=1000&color=00F7FF&center=true&vCenter=true&random=false&width=900&lines=Building+AI+Applications;Machine+Learning+%7C+Deep+Learning;Generative+AI+Developer;Computer+Vision+Enthusiast;Full+Stack+Developer;Always+Learning+Something+New+🚀"/>
 
 <br>
-
-<img src="https://komarev.com/ghpvc/?username=ritik4407gupta&label=Profile%20Views&color=0e75b6&style=for-the-badge"/>
-
 </div>
 
 ---
