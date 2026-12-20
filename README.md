@@ -4,7 +4,7 @@
 
 ### 🚀 AI Engineer in Progress • Machine Learning Enthusiast • Full Stack Developer • Generative AI Explorer
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Poppins&weight=600&size=28&pause=1000&color=00F7FF&center=true&vCenter=true&random=false&width=900&lines=Building+AI+Applications;Machine+Learning+%7C+Deep+Learning;Generative+AI+Developer;Computer+Vision+Enthusiast;Full+Stack+Developer;Always+Learning+Something+New+🚀"/>
+<img src="https://readme-typing-svg.herokuapp.com?font=Poppins&weight=600&size=28&pause=1000&color=fb8f2b&center=true&vCenter=true&random=false&width=900&lines=Building+AI+Applications;Machine+Learning+%7C+Deep+Learning;Generative+AI+Developer;Computer+Vision+Enthusiast;Full+Stack+Developer;Always+Learning+Something+New+🚀"/>
 
 <br>
 </div>
