@@ -1,7 +1,5 @@
 <div align="center">
 
-<img src="./snow.svg" width="100%" alt="Snowfall"/>
-
 # 👋 Hi, I'm Ritik Gupta
 
 ### 🚀 AI Engineer in Progress • Machine Learning Enthusiast • Full Stack Developer • Generative AI Explorer
